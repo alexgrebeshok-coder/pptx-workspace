@@ -1,0 +1,29 @@
+{
+  "name": "pptx-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-PMO Presentation Generator - создание презентаций PowerPoint из HTML шаблонов",
+  "main": "create_presentation.js",
+  "scripts": {
+    "build": "node create_presentation_extended.js",
+    "build:basic": "node create_presentation.js",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "keywords": [
+    "pptx",
+    "presentation",
+    "ai-pmo",
+    "powerpoint",
+    "html-to-pptx"
+  ],
+  "author": "AI-PMO Project",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.58.0",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.34.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

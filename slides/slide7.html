@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: 30pt;
+  box-sizing: border-box;
+}
+h2 {
+  font-size: 36pt;
+  font-weight: bold;
+  color: #0052CC;
+  margin: 0 0 25pt 0;
+}
+.metrics-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20pt;
+}
+.metric-card {
+  background: #E8F4F8;
+  border-radius: 8pt;
+  padding: 20pt;
+  text-align: center;
+  border-top: 4pt solid #0052CC;
+}
+.metric-value {
+  font-size: 32pt;
+  font-weight: bold;
+  color: #0052CC;
+  margin: 0;
+}
+.metric-label {
+  font-size: 13pt;
+  color: #555555;
+  margin: 8pt 0 0 0;
+}
+</style>
+</head>
+<body>
+<h2>Финансовые Результаты</h2>
+<div class="metrics-container">
+  <div class="metric-card">
+    <p class="metric-value">163%</p>
+    <p class="metric-label">ROI за 5 лет</p>
+  </div>
+  <div class="metric-card">
+    <p class="metric-value">120+</p>
+    <p class="metric-label">млн руб экономии/год</p>
+  </div>
+  <div class="metric-card">
+    <p class="metric-value">25-30%</p>
+    <p class="metric-label">сокращение сроков</p>
+  </div>
+  <div class="metric-card">
+    <p class="metric-value">15% → 5%</p>
+    <p class="metric-label">снижение превышений бюджета</p>
+  </div>
+</div>
+</body>
+</html>
